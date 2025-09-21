@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>予測 | Delivery Navigator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h1>Delivery Navigator</h1>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="record.html">記録</a></li>
+                <li><a href="analysis.html">分析</a></li>
+                <li><a href="predict.html">予測</a></li>
+                <li><a href="community.html">コミュニティ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="predict-section" class="animated-element">
+            <div class="container">
+                <h2>AI需要予測＆最適ルート</h2>
+                <div id="map-container" class="animated-element"></div>
+                <div class="route-demo animated-element">
+                    <h3>最適ルートナビ</h3>
+                    <p>複数の配達依頼を効率的に回るための最短ルートを提案します。</p>
+                    <button id="show-route-btn">ルートを計算</button>
+                    <p id="route-result"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Delivery Navigator. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script src="script-predict.js"></script>
+</body>
+</html>

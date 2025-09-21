@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分析 | Delivery Navigator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h1>Delivery Navigator</h1>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="record.html">記録</a></li>
+                <li><a href="analysis.html">分析</a></li>
+                <li><a href="predict.html">予測</a></li>
+                <li><a href="community.html">コミュニティ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard" class="animated-element">
+            <div class="container">
+                <h2>あなたの収支ダッシュボード</h2>
+                <div class="dashboard-grid">
+                    <div class="metric-card animated-element">
+                        <h3>本日の合計報酬</h3>
+                        <p id="total-amount">0 円</p>
+                    </div>
+                    <div class="metric-card animated-element">
+                        <h3>平均時給</h3>
+                        <p id="average-hourly-rate">0 円</p>
+                    </div>
+                    <div class="metric-card animated-element">
+                        <h3>平均単価 (1配達あたり)</h3>
+                        <p id="average-price-per-delivery">0 円</p>
+                    </div>
+                    <div class="metric-card animated-element">
+                        <h3>1kmあたりの単価</h3>
+                        <p id="average-price-per-km">0 円</p>
+                    </div>
+                </div>
+                <div class="chart-container animated-element">
+                    <canvas id="efficiency-chart"></canvas>
+                </div>
+                <div class="advice-box animated-element">
+                    <h3>AIからのアドバイス</h3>
+                    <p id="ai-advice">データを記録すると、AIがあなただけの効率アップ術を提案します。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Delivery Navigator. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+    <script src="script-analysis.js"></script>
+</body>
+</html>

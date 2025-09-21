@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コミュニティ | Delivery Navigator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h1>Delivery Navigator</h1>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="record.html">記録</a></li>
+                <li><a href="analysis.html">分析</a></li>
+                <li><a href="predict.html">予測</a></li>
+                <li><a href="community.html">コミュニティ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="community-section" class="animated-element">
+            <div class="container">
+                <h2>コミュニティ掲示板</h2>
+                <div class="board animated-element">
+                    <div class="post-form">
+                        <textarea id="post-input" placeholder="配達のコツや情報をシェアしましょう..." rows="4"></textarea>
+                        <button id="post-btn">投稿する</button>
+                    </div>
+                    <div id="posts-list">
+                        <div class="post-item">
+                            <p class="post-text">「新宿エリア、雨の日は注文が集中しやすいです。稼ぎ時ですよ！」</p>
+                            <p class="post-meta">投稿者: ベテラン配達員 (2025/09/21)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Delivery Navigator. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="script-community.js"></script>
+</body>
+</html>

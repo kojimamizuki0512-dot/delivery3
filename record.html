@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>記録 | Delivery Navigator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h1>Delivery Navigator</h1>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="record.html">記録</a></li>
+                <li><a href="analysis.html">分析</a></li>
+                <li><a href="predict.html">予測</a></li>
+                <li><a href="community.html">コミュニティ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="data-entry" class="animated-element">
+            <div class="container">
+                <h2>配達記録の入力</h2>
+                <div class="data-entry-container">
+                    <div class="upload-section animated-element">
+                        <h3>📸 写真から自動入力</h3>
+                        <p>配達完了画面のスクリーンショットをアップロード。</p>
+                        <input type="file" id="photo-upload" accept="image/*" />
+                        <button id="upload-btn">写真を選択</button>
+                        <div id="preview-area"></div>
+                        <div id="loading-indicator" class="hidden">AIが分析中...</div>
+                    </div>
+                    
+                    <div class="manual-section animated-element">
+                        <h3>✍️ 手動で入力</h3>
+                        <form id="delivery-form">
+                            <label for="amount">報酬 (円):</label>
+                            <input type="number" id="amount" required>
+                            <label for="time">所要時間 (分):</label>
+                            <input type="number" id="time" required>
+                            <label for="distance">走行距離 (km):</label>
+                            <input type="number" id="distance" step="0.1" required>
+                            <button type="submit">記録を保存</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Delivery Navigator. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="script-record.js"></script>
+</body>
+</html>
